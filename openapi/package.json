@@ -6,6 +6,6 @@
     "docs": "redocly build-docs openapi.yaml -o ../.cache/docs/api.html"
   },
   "devDependencies": {
-    "@redocly/cli": "2.77.0"
+    "@redocly/cli": "2.79.0"
   }
 }
